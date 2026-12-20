@@ -1,12 +1,11 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=F5A623&center=true&vCenter=true&width=500&lines=Hey%2C+I'm+EXORT+%F0%9F%91%8B;beyond+time...;GoldSrc+%2F+CS+1.6+developer" alt="Typing intro" />
+<h1>Hey, I'm EXORT 👋</h1>
+<p><i>GoldSrc / CS 1.6 developer · beyond time...</i></p>
 
 <p>
   <a href="https://wared.ro"><img src="https://img.shields.io/badge/wared.ro-website-F5A623?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://restrike.ro"><img src="https://img.shields.io/badge/restrike.ro-CS%201.6-1f6feb?style=for-the-badge&logo=counterstrike&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=EXORTEM&style=for-the-badge&color=555555&label=Profile+views" />
-</p>
+  <a href="https://restrike.ro"><img src="https://img.shields.io/badge/restrike.ro-CS%201.6-1f6feb?style=for-the-badge&logo=counterstrike&logoColor=white" /></a></p>
 
 </div>
 
