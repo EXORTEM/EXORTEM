@@ -32,17 +32,6 @@
 | [**restrike.ro**](https://restrike.ro) | Custom CS 1.6 client built on Xash3D |
 | [**goldsrc-archive**](https://github.com/EXORTEM/goldsrc-archive) | HLDS builds and GoldSrc Metamod plugins (Linux) |
 
-### 📊 Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=EXORTEM&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EXORTEM&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=EXORTEM&theme=tokyonight&hide_border=true" />
-</div>
-
 ---
 
 <div align="center"><sub>beyond time...</sub></div>
